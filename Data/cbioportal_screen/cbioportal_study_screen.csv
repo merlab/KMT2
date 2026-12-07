@@ -1,0 +1,428 @@
+"studyId","name","cancerTypeId","pmid","sample_list","n_TCGA_patients_removed","n_patients","n_WDR5","n_RBBP5","n_WDR82","mut_WDR5","mut_RBBP5","mut_WDR82","not_patients","meets_rule","overlaps_most_with","n_shared_patient_ids"
+"pan_origimed_2020","China Pan-cancer (OrigiMed, Nature 2022)","mixed","35871175","pan_origimed_2020_sequenced",0,10194,10194,10194,10194,0,0,0,FALSE,TRUE,"",0
+"msk_ch_2020","Cancer Therapy and Clonal Hematopoiesis (MSK, Nat Genet 2020)","mixed","33106634","msk_ch_2020_sequenced",0,7216,5280,5280,5280,0,0,0,FALSE,TRUE,"luad_mskcc_2023_met_organotropism",55
+"mds_mskcc_2020","Myelodysplastic (MSK, 2020)","mds","27276561,30333627,24030381","mds_mskcc_2020_sequenced",136,4095,890,890,890,0,0,0,FALSE,TRUE,"",0
+"pancan_pcawg_2020","Pan-cancer analysis of whole genomes (ICGC/TCGA, Nature 2020)","mixed","32025007","pancan_pcawg_2020_sequenced",0,2565,2565,2565,2565,4,9,4,FALSE,TRUE,"",0
+"luad_mskcc_2023_met_organotropism","Lung Adenocarcinoma Met Organotropism (MSK, Cancer Cell 2023)","luad","37084736","luad_mskcc_2023_met_organotropism_sequenced",0,2298,221,221,221,2,2,0,FALSE,TRUE,"msk_ch_2020",55
+"nbl_target_2018_pub","Pediatric Neuroblastoma (TARGET, 2018)","nbl",NA,"nbl_target_2018_pub_sequenced",0,1076,1076,1076,1076,0,0,0,FALSE,TRUE,"nbl_target_gdc",471
+"cll_broad_2022","Chronic Lymphocytic Leukemia (Broad, Nature Genetics 2022)","cllsll","35927489","cll_broad_2022_sequenced",0,1074,1074,1074,1074,0,0,1,FALSE,TRUE,"",0
+"acc_2019","Adenoid Cystic Carcinoma Project (J Clin Invest 2019)","acyc","31483290","acc_2019_sequenced",0,1045,1045,1045,1045,0,0,0,FALSE,TRUE,"acyc_mskcc_2013",60
+"crc_sysucc_2022","Colorectal Cancer- ChangKang Project (SYSUCC, Nat Commun 2022)","coadread","35487942","crc_sysucc_2022_sequenced",0,1015,1015,1015,1015,10,13,1,FALSE,TRUE,"",0
+"dlbcl_duke_2017","Diffuse Large B-Cell Lymphoma (Duke, Cell 2017)","dlbclnos","28985567","dlbcl_duke_2017_sequenced",0,1001,1001,1001,1001,0,0,0,FALSE,TRUE,"",0
+"pancan_pdmr_2025","NCI Patient-Derived Models Repository (PDMR, 2025)","mixed",NA,"pancan_pdmr_2025_sequenced",0,950,950,950,950,23,17,9,FALSE,TRUE,"",0
+"ccrcc_sjuh_2023","Renal Cell Carcinoma (St. James, Clin Cancer Res 2023)","ccrcc","36815791","ccrcc_sjuh_2023_sequenced",0,943,943,943,943,0,0,0,FALSE,TRUE,"",0
+"aml_stjude_2024","Pediatric Acute Myeloid Leukemia (St. Jude, Nat Genet 2024)","aml","38212634","aml_stjude_2024_sequenced",0,887,887,887,887,0,0,0,FALSE,TRUE,"",0
+"pediatric_dkfz_2017","Pediatric Pan-Cancer (DKFZ, Nature 2017)","mixed","29489754","pediatric_dkfz_2017_sequenced",0,876,876,876,876,1,0,0,FALSE,TRUE,"mbl_dkfz_2017",217
+"aml_ohsu_2022","Acute Myeloid Leukemia (OHSU, Cancer Cell 2022)","aml","35868306","aml_ohsu_2022_sequenced",0,785,785,785,785,0,0,0,FALSE,TRUE,"",0
+"mbn_mdacc_2013","Mature B-cell malignancies (MD Anderson Cancer Center)","mbn",NA,"mbn_mdacc_2013_sequenced",0,755,755,755,755,0,0,0,FALSE,TRUE,"",0
+"bll_target_gdc","B-Lymphoblastic Leukemia/Lymphoma (TARGET GDC, 2025)","bll",NA,"bll_target_gdc_sequenced",0,717,717,717,717,0,1,0,FALSE,TRUE,"all_phase2_target_2018_pub",29
+"csf_msk_2024","Cerebrospinal Fluid Circulating Tumor DNA (MSK, Acta Neuropathol Commun 2024)","mixed","39289779","csf_msk_2024_sequenced",0,711,324,324,324,0,0,0,FALSE,TRUE,"msk_ch_2020",10
+"pancan_mappyacts_2022","Pediatric European MAPPYACTS Trial (Gustave Roussy, Cancer Discov 2022)","mixed","35292802","pancan_mappyacts_2022_sequenced",0,674,674,674,674,0,0,0,FALSE,TRUE,"",0
+"wt_target_2018_pub","Pediatric Wilms' Tumor (TARGET, 2018)","wt",NA,"wt_target_2018_pub_sequenced",0,652,652,652,652,0,0,0,FALSE,TRUE,"wt_target_gdc",38
+"hdcn_msk_2025","Histiocytic and Dendritic Cell Neoplasms (MSK, 2025)","hdcn",NA,"hdcn_msk_2025_sequenced",0,639,639,639,639,0,0,0,FALSE,TRUE,"histiocytosis_cobi_msk_2019",11
+"coadread_dfci_2016","Colorectal Adenocarcinoma (DFCI, Cell Reports 2016)","coadread","27149842","coadread_dfci_2016_sequenced",0,619,619,619,619,4,14,3,FALSE,TRUE,"",0
+"pog570_bcgsc_2020","Pan-cancer Analysis of Advanced and Metastatic Tumors (BCGSC, Nature Cancer 2020)","mixed","35121966","pog570_bcgsc_2020_sequenced",0,570,570,570,570,0,3,2,FALSE,TRUE,"sclc_jhu",1
+"prad_p1000","Prostate Adenocarcinoma (MSK/DFCI, Nature Genetics 2018)","prad","29610475","prad_p1000_sequenced",457,556,556,556,556,2,2,0,FALSE,TRUE,"prad_su2c_2015",111
+"cll_broad_2015","Chronic Lymphocytic Leukemia (Broad, Nature 2015)","cllsll","26466571","cll_broad_2015_sequenced",0,537,537,537,537,0,0,0,FALSE,TRUE,"",0
+"aml_ohsu_2018","Acute Myeloid Leukemia (OHSU, Nature 2018)","aml","30333627","aml_ohsu_2018_sequenced",0,531,531,531,531,0,0,0,FALSE,TRUE,"",0
+"cll_iuopa_2015","Chronic Lymphocytic Leukemia (IUOPA, Nature 2015)","cllsll","26200345","cll_iuopa_2015_sequenced",0,506,506,506,506,0,1,0,FALSE,TRUE,"",0
+"metastatic_solid_tumors_mich_2017","Metastatic Solid Cancers (UMich, Nature 2017)","mixed","28783718","metastatic_solid_tumors_mich_2017_sequenced",0,500,500,500,500,0,3,0,FALSE,TRUE,"prad_p1000",55
+"aml_target_gdc","Acute Myeloid Leukemia (TARGET GDC, 2025)","aml",NA,"aml_target_gdc_sequenced",0,498,498,498,498,0,0,0,FALSE,TRUE,"aml_target_2018_pub",110
+"hcc_clca_2024","Hepatocellular Carcinoma (CLCA, Nature 2024)","hcc","38355797","hcc_clca_2024_sequenced",0,494,494,494,494,2,4,1,FALSE,TRUE,"",0
+"mbl_dkfz_2017","Medulloblastoma (DKFZ, Nature 2017)","mbl","28726821","mbl_dkfz_2017_sequenced",0,491,491,491,491,0,0,0,FALSE,TRUE,"pediatric_dkfz_2017",217
+"nbl_target_gdc","Neuroblastoma (TARGET GDC, 2025)","nbl",NA,"nbl_target_gdc_sequenced",0,471,471,471,471,0,0,0,FALSE,TRUE,"nbl_target_2018_pub",471
+"prad_su2c_2019","Metastatic Prostate Adenocarcinoma (SU2C/PCF Dream Team, PNAS 2019)","prad","31061129","prad_su2c_2019_sequenced",0,429,429,429,429,1,1,0,FALSE,TRUE,"prad_su2c_2015",25
+"chol_icgc_2017","Cholangiocarcinoma (ICGC, Cancer Discov 2017)","chol","28667006","chol_icgc_2017_sequenced",0,417,417,417,417,0,0,0,FALSE,TRUE,"",0
+"paad_qcmg_uq_2016","Pancreatic Adenocarcinoma (QCMG, Nature 2016)","paad","26909576","paad_qcmg_uq_2016_sequenced",0,383,383,383,383,0,0,0,FALSE,TRUE,"",0
+"luad_oncosg_2020","Lung Adenocarcinoma (OncoSG, Nat Genet 2020)","luad","32015526","luad_oncosg_2020_sequenced",0,302,302,302,302,0,0,0,FALSE,TRUE,"",0
+"brca_mbcproject_2022","The Metastatic Breast Cancer Project (Provisional, December 2021)","brca",NA,"brca_mbcproject_2022_sequenced",0,301,301,301,301,2,0,1,FALSE,TRUE,"brca_mbcproject_wagle_2017",178
+"mbn_sfu_2023","Mature B-Cell Neoplasms (Simon Fraser University, Blood 2023)","mbn","36201743","mbn_sfu_2023_sequenced",0,297,297,297,297,1,1,0,FALSE,TRUE,"",0
+"prostate_dkfz_2018","Prostate Cancer (DKFZ, Cancer Cell 2018)","prostate","30537516","prostate_dkfz_2018_sequenced",0,282,282,282,282,0,0,0,FALSE,TRUE,"",0
+"coad_silu_2022","Colon Cancer (Sidra-LUMC AC-ICAM, Nat Med 2023)","coad","37202560","coad_silu_2022_sequenced",0,281,281,281,281,3,4,0,FALSE,TRUE,"",0
+"difg_glass","Diffuse Glioma (GLASS Consortium)","difg","35649412,38117484","difg_glass_sequenced",26,273,273,273,273,3,0,1,FALSE,TRUE,"difg_glass_2019",195
+"prad_cpcg_2017","Prostate Adenocarcinoma (CPC-GENE, Nature 2017)","prad","28068672","prad_cpcg_2017_sequenced",205,272,272,272,272,0,0,0,FALSE,TRUE,"prad_broad",96
+"rcc_cptac_gdc","Renal Cell Carcinoma (CPTAC GDC, 2025)","rcc",NA,"rcc_cptac_gdc_sequenced",0,260,260,260,260,1,1,0,FALSE,TRUE,"",0
+"mixed_allen_2018","MSS Mixed Solid Tumors (Broad/Dana-Farber, Nat Genet 2018)","mixed","30150660","mixed_allen_2018_sequenced",0,249,249,249,249,3,4,2,FALSE,TRUE,"skcm_dfci_2015",91
+"pptc_2019","Pediatric Preclinical Testing Consortium  (CHOP, Cell Rep 2019)","mixed","31693904","pptc_2019_sequenced",0,244,244,244,244,0,2,1,FALSE,TRUE,"",0
+"hcc_inserm_fr_2015","Hepatocellular Carcinomas (INSERM, Nat Genet 2015)","hcc","25822088","hcc_inserm_fr_2015_sequenced",0,243,243,243,243,0,1,0,FALSE,TRUE,"",0
+"blca_iatlas_imvigor210_2017","Metastatic Bladder Urothelial Carcinoma (IMvigor210 Phase II Trial, ESMO Open. 2024) - iAtlas Harmonized","blca","39642637,27939400","blca_iatlas_imvigor210_2017_sequenced",0,242,242,242,242,3,2,1,FALSE,TRUE,"prad_p1000",1
+"uec_cptac_gdc","Uterine Endometrioid Carcinoma (CPTAC GDC, 2025)","uec",NA,"uec_cptac_gdc_sequenced",0,241,241,241,241,10,7,1,FALSE,TRUE,"ucec_cptac_2020",95
+"nbl_broad_2013","Neuroblastoma (Broad, Nat Genet 2013)","nbl","23334666","nbl_broad_2013_sequenced",0,240,240,240,240,0,0,0,FALSE,TRUE,"nbl_target_2018_pub",240
+"bcc_unige_2016","Basal Cell Carcinoma (UNIGE, Nat Genet 2016)","bcc","26950094","bcc_unige_2016_sequenced",0,236,107,107,107,3,2,1,FALSE,TRUE,"",0
+"lung_nci_2022","Lung Cancer in Never Smokers (NCI, Nature Genetics 2021)","luad","34493867","lung_nci_2022_sequenced",0,232,232,232,232,0,0,0,FALSE,TRUE,"",0
+"lihc_amc_prv","Liver Hepatocellular Carcinoma (AMC, Hepatology 2014)","hcc","24798001","lihc_amc_prv_sequenced",0,231,231,231,231,0,1,1,FALSE,TRUE,"",0
+"luad_cptac_gdc","Lung Adenocarcinoma (CPTAC GDC, 2025)","luad",NA,"luad_cptac_gdc_sequenced",0,229,229,229,229,0,3,0,FALSE,TRUE,"luad_cptac_2020",105
+"brca_igr_2015","Metastatic Breast Cancer (INSERM, PLoS Med 2016)","brca","28027327","brca_igr_2015_sequenced",0,216,216,216,216,3,0,0,FALSE,TRUE,"",0
+"lipo_msk_2026","Liposarcoma (MSK, 2026)","lipo",NA,"lipo_msk_2026_sequenced",0,210,210,210,210,0,0,0,FALSE,TRUE,"",0
+"mm_broad","Multiple Myeloma (Broad, Cancer Cell 2014)","pcm","24434212","mm_broad_sequenced",0,205,205,205,205,1,0,0,FALSE,TRUE,"",0
+"brain_cptac_2020","Pediatric Brain Cancer (CPTAC/CHOP, Cell 2020)","brain","33242424","brain_cptac_2020_sequenced",0,199,199,199,199,0,0,0,FALSE,TRUE,"",0
+"brain_cptac_gdc","CNS/Brain Cancer (CPTAC GDC, 2025)","brain",NA,"brain_cptac_gdc_sequenced",0,199,199,199,199,0,0,0,FALSE,TRUE,"gbm_cptac_2021",99
+"difg_glass_2019","Diffuse Glioma (GLASS Consortium, Nature 2019)","difg","31748746","difg_glass_2019_sequenced",24,198,198,198,198,3,0,1,FALSE,TRUE,"difg_glass",195
+"blca_bcan_hcrn_2022","Urothelial Carcinoma (BCAN/HCRN, Nat Commun 2022)","blca","36333289","blca_bcan_hcrn_2022_sequenced",0,192,192,192,192,0,0,0,FALSE,TRUE,"",0
+"brca_smc_2018","Breast Cancer (SMC 2018)","brca","29713003","brca_smc_2018_sequenced",0,186,186,186,186,0,0,0,FALSE,TRUE,"",0
+"luad_broad","Lung Adenocarcinoma (Broad, Cell 2012)","luad","22980975","luad_broad_sequenced",0,183,183,183,183,0,3,0,FALSE,TRUE,"",0
+"brca_mbcproject_wagle_2017","The Metastatic Breast Cancer Project (Archived, 2020)","brca",NA,"brca_mbcproject_wagle_2017_sequenced",0,180,180,180,180,1,0,0,FALSE,TRUE,"brca_mbcproject_2022",178
+"gct_msk_2016","Germ Cell Tumors (MSK, J Clin Oncol 2016)","testis","27646943","gct_msk_2016_sequenced",0,180,180,180,180,0,0,0,FALSE,TRUE,"msk_ch_2020",8
+"prad_mskcc","Prostate Adenocarcinoma (MSK, Cancer Cell 2010)","prad","20579941","prad_mskcc_sequenced",0,180,9,9,9,0,0,0,FALSE,TRUE,"",0
+"pancreas_cptac_gdc","Pancreatic Cancer (CPTAC GDC, 2025)","pancreas",NA,"pancreas_cptac_gdc_sequenced",0,162,162,162,162,0,0,0,FALSE,TRUE,"paad_cptac_2021",139
+"ampca_bcm_2016","Ampullary Carcinoma (Baylor College of Medicine, Cell Reports 2016)","ampca","26804919","ampca_bcm_2016_sequenced",0,160,160,160,160,0,1,0,FALSE,TRUE,"",0
+"lcll_broad_2013","Chronic Lymphocytic Leukemia (Broad, Cell 2013)","cllsll","23415222","lcll_broad_2013_sequenced",0,160,160,160,160,0,0,0,FALSE,TRUE,"",0
+"thyroid_gatci_2024","Anaplastic Thyroid Cancers (GATCI, Cell Reports 2024)","thyroid","38412093","thyroid_gatci_2024_sequenced",0,158,158,158,158,0,1,0,FALSE,TRUE,"",0
+"rcc_iatlas_immotion150_2018","Renal Cell Carcinoma (IMmotion150 Clinical Trial, Nat Med. 2018) - iAtlas Harmonized","rcc","29867230","rcc_iatlas_immotion150_2018_sequenced",0,158,158,158,158,2,1,2,FALSE,TRUE,"",0
+"esca_broad","Esophageal Adenocarcinoma (DFCI, Nat Genet 2013)","esca","23525077","esca_broad_sequenced",0,151,151,151,151,0,0,0,FALSE,TRUE,"",0
+"mpn_cimr_2013","Myeloproliferative Neoplasms (CIMR, NEJM 2013)","mpn","24325359","mpn_cimr_2013_sequenced",0,151,151,151,151,0,0,0,FALSE,TRUE,"",0
+"aml_target_2018_pub","Pediatric Acute Myeloid Leukemia (TARGET, 2018)","aml",NA,"aml_target_2018_pub_sequenced",0,150,150,150,150,0,0,0,FALSE,TRUE,"aml_target_gdc",110
+"prad_su2c_2015","Metastatic Prostate Cancer (SU2C/PCF Dream Team, Cell 2015)","prad","26000489","prad_su2c_2015_sequenced",0,150,150,150,150,0,0,0,FALSE,TRUE,"prad_p1000",111
+"skcm_yale","Skin Cutaneous Melanoma (Yale, Nat Genet 2012)","skcm","22842228","skcm_yale_sequenced",0,147,147,147,147,1,0,0,FALSE,TRUE,"",0
+"stad_oncosg_2018","Gastric Cancer (OncoSG, 2018)","stad","29670109","stad_oncosg_2018_sequenced",0,147,147,147,147,0,0,0,FALSE,TRUE,"",0
+"coadread_cass_2020","Colorectal Cancer (CAS Shanghai, Cancer Cell 2020)","coadread","32888432","coadread_cass_2020_sequenced",0,146,146,146,146,0,4,0,FALSE,TRUE,"",0
+"nccrcc_genentech_2014","Renal Non-Clear Cell Carcinoma (Genentech, Nat Genet 2014)","nccrcc","25401301","nccrcc_genentech_2014_sequenced",0,145,145,145,145,0,0,0,FALSE,TRUE,"brca_iatlas_anders_2022",6
+"mel_dfci_2019","Metastatic Melanoma (DFCI, Nature Medicine 2019)","mel","31792460","mel_dfci_2019_sequenced",0,144,144,144,144,3,1,1,FALSE,TRUE,"mel_iatlas_liu_2019",122
+"paad_cptac_2021","Pancreatic Ductal Adenocarcinoma (CPTAC, Cell 2021)","paad","34534465","paad_cptac_2021_sequenced",0,140,140,140,140,1,0,0,FALSE,TRUE,"pancreas_cptac_gdc",139
+"escc_ucla_2014","Esophageal Squamous Cell Carcinoma (UCLA, Nat Genet 2014)","escc","24686850","escc_ucla_2014_sequenced",0,139,20,20,20,0,0,0,FALSE,TRUE,"",0
+"all_phase2_target_2018_pub","Pediatric Acute Lymphoid Leukemia - Phase II (TARGET, 2018)","bll",NA,"all_phase2_target_2018_pub_sequenced",0,137,137,137,137,0,0,0,FALSE,TRUE,"bll_target_gdc",29
+"os_target_gdc","Osteosarcoma (TARGET GDC, 2025)","os",NA,"os_target_gdc_sequenced",0,137,137,137,137,1,0,0,FALSE,TRUE,"",0
+"dlbcl_dfci_2018","Diffuse Large B cell Lymphoma (DFCI, Nat Med 2018)","dlbclnos","29713087","dlbcl_dfci_2018_sequenced",0,135,135,135,135,1,0,0,FALSE,TRUE,"dlbc_broad_2012",12
+"sft_sysucc_2023","Solitary Fibrous Tumors (SYSUCC, Nat Commun 2023)","mixed","37980418","sft_sysucc_2023_sequenced",0,131,131,131,131,0,0,0,FALSE,TRUE,"",0
+"breast_cptac_gdc","Breast Cancer (CPTAC GDC, 2025)","breast",NA,"breast_cptac_gdc_sequenced",0,126,126,126,126,1,0,1,FALSE,TRUE,"",0
+"mbl_icgc","Medulloblastoma (ICGC, Nature 2012)","mbl","22832583","mbl_icgc_sequenced",0,125,125,125,125,0,0,0,FALSE,TRUE,"mbl_dkfz_2017",63
+"brca_cptac_2020","Proteogenomic landscape of breast cancer (CPTAC, Cell 2020)","brca","33212010","brca_cptac_2020_sequenced",0,122,122,122,122,1,1,1,FALSE,TRUE,"",0
+"mel_iatlas_liu_2019","Metastatic Melanoma (DFCI, Nat Med. 2019) - iAtlas Harmonized","mel","31792460","mel_iatlas_liu_2019_sequenced",0,122,122,122,122,2,2,1,FALSE,TRUE,"mel_dfci_2019",122
+"hccihch_pku_2019","Combined Hepatocellular and Intrahepatic Cholangiocarcinoma (Peking University, Cancer Cell 2019)","hccihch","31130341","hccihch_pku_2019_sequenced",0,121,121,121,121,0,0,0,FALSE,TRUE,"",0
+"skcm_broad","Skin Cutaneous Melanoma (Broad, Cell 2012)","skcm","22817889","skcm_broad_sequenced",0,121,121,121,121,2,2,2,FALSE,TRUE,"skcm_broad_dfarber",23
+"sclc_ucologne_2015","Small Cell Lung Cancer (U Cologne, Nature 2015)","sclc","26168399","sclc_ucologne_2015_sequenced",0,120,120,120,120,0,1,0,FALSE,TRUE,"",0
+"utuc_msk_2019","Upper Tract Urothelial Carcinoma (MSK, Nat Commun 2020)","utuc","32332851","utuc_msk_2019_sequenced",0,119,24,24,24,0,0,0,FALSE,TRUE,"",0
+"thyroid_mskcc_2016","Poorly-Differentiated and Anaplastic Thyroid Cancers (MSK, JCI 2016)","thyroid","26878173","thyroid_mskcc_2016_sequenced",0,117,82,82,82,0,0,0,FALSE,TRUE,"",0
+"mnm_washu_2016","Acute myeloid leukemia or myelodysplastic syndromes (WashU, 2016)","mnm","27959731","mnm_washu_2016_sequenced",0,116,60,60,60,0,0,0,FALSE,TRUE,"",0
+"mng_utoronto_2021","Meningioma (University of Toronto, Nature 2021)","mng","34433969","mng_utoronto_2021_sequenced",0,115,115,115,115,0,0,0,FALSE,TRUE,"",0
+"hcc_meric_2021","Hepatocellular Carcinoma (MERiC/Basel, Nat Commun. 2022)","hcc","35508466","hcc_meric_2021_sequenced",0,114,114,114,114,1,2,0,FALSE,TRUE,"",0
+"es_iocurie_2014","Ewing Sarcoma (Institut Curie, Cancer Discov 2014)","es","25223734","es_iocurie_2014_sequenced",0,112,112,112,112,0,0,0,FALSE,TRUE,"",0
+"prad_broad","Prostate Adenocarcinoma (Broad/Cornell, Nat Genet 2012)","prad","22610119","prad_broad_sequenced",0,112,112,112,112,0,1,0,FALSE,TRUE,"prad_p1000",106
+"luad_cptac_2020","Lung Adenocarcinoma (CPTAC, Cell 2020)","luad","32649874","luad_cptac_2020_sequenced",0,110,110,110,110,0,3,0,FALSE,TRUE,"luad_cptac_gdc",105
+"skcm_dfci_2015","Metastatic Melanoma (DFCI, Science 2015)","skcm","26359337","skcm_dfci_2015_sequenced",0,110,110,110,110,1,3,2,FALSE,TRUE,"mixed_allen_2018",91
+"paad_utsw_2015","Pancreatic Cancer (UTSW, Nat Commun 2015)","paad","25855536","paad_utsw_2015_sequenced",0,109,109,109,109,0,0,0,FALSE,TRUE,"",0
+"lusc_cptac_gdc","Lung Squamous Cell Carcinoma (CPTAC GDC, 2025)","lusc",NA,"lusc_cptac_gdc_sequenced",0,109,109,109,109,0,0,0,FALSE,TRUE,"lusc_cptac_2021",108
+"lusc_cptac_2021","Lung Squamous Cell Carcinoma (CPTAC, Cell 2021)","lusc","34358469","lusc_cptac_2021_sequenced",0,108,108,108,108,0,0,0,FALSE,TRUE,"lusc_cptac_gdc",108
+"ccrcc_utokyo_2013","Renal Clear Cell Carcinoma (UTokyo, Nat Genet 2013)","ccrcc","23797736","ccrcc_utokyo_2013_sequenced",0,106,106,106,106,0,1,0,FALSE,TRUE,"",0
+"coad_cptac_2019","Colon Cancer (CPTAC-2 Prospective, Cell 2019)","coad","31031003","coad_cptac_2019_sequenced",0,106,106,106,106,3,0,2,FALSE,TRUE,"coad_cptac_gdc",104
+"ohnca_cptac_gdc","Head and Neck Carcinoma, Other (CPTAC GDC, 2025)","ohnca",NA,"ohnca_cptac_gdc_sequenced",0,106,106,106,106,1,1,0,FALSE,TRUE,"",0
+"cllsll_icgc_2011","Chronic lymphocytic leukemia (ICGC, Nature Genetics 2011)","cllsll","22158541","cllsll_icgc_2011_sequenced",0,105,105,105,105,0,0,0,FALSE,TRUE,"",0
+"coad_cptac_gdc","Colon Adenocarcinoma (CPTAC GDC, 2025)","coad",NA,"coad_cptac_gdc_sequenced",0,104,104,104,104,3,0,1,FALSE,TRUE,"coad_cptac_2019",104
+"brca_broad","Breast Invasive Carcinoma (Broad, Nature 2012)","brca","22722202","brca_broad_sequenced",0,103,103,103,103,0,0,0,FALSE,TRUE,"",0
+"es_dfarber_broad_2014","Pediatric Ewing Sarcoma (DFCI, Cancer Discov 2014)","es","25186949","es_dfarber_broad_2014_sequenced",0,103,103,103,103,1,0,0,FALSE,TRUE,"",0
+"ihch_smmu_2014","Intrahepatic Cholangiocarcinoma (Shanghai, Nat Commun 2014)","ihch","25526346","ihch_smmu_2014_sequenced",0,103,103,103,103,1,0,0,FALSE,TRUE,"",0
+"luad_cas_2020","Lung Adenocarcinoma (CAS, Cell 2020)","luad","32649877","luad_cas_2020_sequenced",0,103,103,103,103,0,0,0,FALSE,TRUE,"",0
+"brca_sanger","Breast Invasive Carcinoma (Sanger, Nature 2012)","brca","22722201","brca_sanger_sequenced",0,100,100,100,100,0,0,0,FALSE,TRUE,"",0
+"nsclc_tracerx_2017","Non-Small Cell Lung Cancer (TRACERx, NEJM & Nature 2017)","nsclc","28445112,28445469","nsclc_tracerx_2017_sequenced",0,100,100,100,100,1,3,0,FALSE,TRUE,"",0
+"stad_pfizer_uhongkong","Stomach Adenocarcinoma (Pfizer and UHK, Nat Genet 2014)","stad","24816253","stad_pfizer_uhongkong_sequenced",0,100,100,100,100,0,0,0,FALSE,TRUE,"stad_uhongkong",3
+"blca_bgi","Bladder Urothelial Carcinoma (BGI, Nat Genet 2013)","blca","24121792","blca_bgi_sequenced",0,99,99,99,99,0,0,0,FALSE,TRUE,"",0
+"gbm_cptac_2021","Glioblastoma (CPTAC, Cell 2021)","difg","33577785","gbm_cptac_2021_sequenced",0,99,99,99,99,0,0,0,FALSE,TRUE,"brain_cptac_gdc",99
+"paad_icgc","Pancreatic Adenocarcinoma (ICGC, Nature 2012)","paad","23103869","paad_icgc_sequenced",0,99,99,99,99,0,1,0,FALSE,TRUE,"",0
+"kirc_bgi","Kidney Renal Clear Cell Carcinoma (BGI, Nat Genet 2012)","ccrcc","22138691","kirc_bgi_sequenced",0,98,98,98,98,0,0,0,FALSE,TRUE,"",0
+"panet_arcnet_2017","Pancreatic Neuroendocrine Tumors (Multi-Institute, Nature 2017)","panet","28199314","panet_arcnet_2017_sequenced",0,98,98,98,98,0,0,0,FALSE,TRUE,"",0
+"past_dkfz_heidelberg_2013","Pilocytic Astrocytoma (ICGC, Nature Genetics 2013)","past","23817572","past_dkfz_heidelberg_2013_sequenced",0,96,96,96,96,0,0,0,FALSE,TRUE,"pediatric_dkfz_2017",85
+"ucec_cptac_2020","Endometrial Carcinoma (CPTAC, Cell 2020)","ucec","32059776","ucec_cptac_2020_sequenced",0,95,95,95,95,4,3,1,FALSE,TRUE,"uec_cptac_gdc",95
+"ovary_cptac_gdc","Ovarian Cancer (CPTAC GDC, 2025)","ovary",NA,"ovary_cptac_gdc_sequenced",0,95,95,95,95,1,0,0,FALSE,TRUE,"",0
+"prad_idhmut_msk_2025","Prostate Cancer-IDH Driver Mutant Cohort (MSK, 2024)","prad",NA,"prad_idhmut_msk_2025_sequenced",0,95,42,42,42,0,0,0,FALSE,TRUE,"",0
+"angs_painter_2025","The Angiosarcoma Project - Count Me In (Provisional, April 2025)","angs",NA,"angs_painter_2025_sequenced",0,93,93,93,93,0,0,0,FALSE,TRUE,"",0
+"mbl_broad_2012","Medulloblastoma (Broad, Nature 2012)","mbl","22820256","mbl_broad_2012_sequenced",0,92,92,92,92,0,0,0,FALSE,TRUE,"mbl_dkfz_2017",84
+"escc_icgc","Esophageal Squamous Cell Carcinoma (ICGC, Nature 2014)","escc","24670651","escc_icgc_sequenced",0,88,88,88,88,0,1,0,FALSE,TRUE,"",0
+"mixed_pipseq_2017","Pediatric Pan-cancer (Columbia U, Genome Med 2016)","mixed","28007021","mixed_pipseq_2017_sequenced",0,88,88,88,88,0,0,0,FALSE,TRUE,"",0
+"nbl_amc_2012","Neuroblastoma (AMC Amsterdam, Nature 2012)","nbl","22367537","nbl_amc_2012_sequenced",0,87,87,87,87,0,0,0,FALSE,TRUE,"",0
+"all_stjude_2015","Acute Lymphoblastic Leukemia (St Jude, Nat Genet 2015)","bll","25730765","all_stjude_2015_sequenced",0,85,85,85,85,0,0,0,FALSE,TRUE,"pediatric_dkfz_2017",6
+"cscc_ucsf_2021","Cutaneous Squamous Cell Carcinoma (UCSF, NPJ Genom Med 2021)","cscc","34272401","cscc_ucsf_2021_sequenced",0,83,83,83,83,0,2,0,FALSE,TRUE,"",0
+"alk_msk_2026","Non-Small Cell Lung Cancer (MSK, 2026)","nsclc",NA,"alk_msk_2026_sequenced",0,83,36,36,36,0,0,0,FALSE,TRUE,"",0
+"nepc_wcm_2016","Neuroendocrine Prostate Cancer (Multi-Institute, Nat Med 2016)","prad","26855148","nepc_wcm_2016_sequenced",0,81,81,81,81,0,0,0,FALSE,TRUE,"",0
+"sclc_jhu","Small Cell Lung Cancer (Johns Hopkins, Nat Genet 2012)","sclc","22941189","sclc_jhu_sequenced",0,80,80,80,80,1,2,0,FALSE,TRUE,"pog570_bcgsc_2020",1
+"hnsc_a5consortium_2025","Hereditary SDHB-Mutant Pheochromocytomas and Paragangliomas (A5 Consortium, Nature Comm 2025)","hnsc","40097403","hnsc_a5consortium_2025_sequenced",0,79,79,79,79,0,0,0,FALSE,TRUE,"",0
+"mpcproject_broad_2021","The Metastatic Prostate Cancer Project (Provisional, June 2021)","prostate",NA,"mpcproject_broad_2021_sequenced",0,79,79,79,79,0,1,0,FALSE,TRUE,"",0
+"egc_tmucih_2015","Gastric Adenocarcinoma (TMUCIH, PNAS 2015)","egc","25583476","egc_tmucih_2015_sequenced",0,78,78,78,78,0,0,1,FALSE,TRUE,"",0
+"ntrk_msk_2019","Tumors with TRK fusions (MSK, Clin Cancer Res 2020)","mixed","31871300","ntrk_msk_2019_sequenced",0,76,76,76,76,0,0,0,FALSE,TRUE,"msk_ch_2020",10
+"nsclc_mskcc_2018","Non-Small Cell Lung Cancer (MSK, Cancer Cell 2018)","nsclc","29657128","nsclc_mskcc_2018_sequenced",0,75,75,75,75,0,1,0,FALSE,TRUE,"",0
+"hnsc_broad","Head and Neck Squamous Cell Carcinoma (Broad, Science 2011)","hnsc","21798893","hnsc_broad_sequenced",0,74,74,74,74,0,1,0,FALSE,TRUE,"",0
+"paad_iatlas_prince_2022","Metastatic Pancreatic Adenocarcinoma (PRINCE Trial, Nat Med. 2022) - iAtlas Harmonized","paad","35662283","paad_iatlas_prince_2022_sequenced",0,74,74,74,74,0,0,0,FALSE,TRUE,"",0
+"coadread_genentech","Colorectal Adenocarcinoma (Genentech, Nature 2012)","coadread","22895193","coadread_genentech_sequenced",0,72,72,72,72,1,1,1,FALSE,TRUE,"",0
+"rt_target_2018_pub","Pediatric Rhabdoid Tumor (TARGET, 2018)","mrt",NA,"rt_target_2018_pub_sequenced",0,72,72,72,72,0,0,0,FALSE,TRUE,"",0
+"all_stjude_2016","Acute Lymphoblastic Leukemia (St Jude, Nat Genet 2016)","bll","27776115","all_stjude_2016_sequenced",0,69,69,69,69,0,0,0,FALSE,TRUE,"",0
+"brca_fuscc_2020","Triple-Negative Breast Cancer (FUSCC, Cell Research 2020)","brca","32719455","brca_fuscc_2020_sequenced",0,69,69,69,69,0,0,0,FALSE,TRUE,"",0
+"acyc_mda_2015","Adenoid Cystic Carcinoma (MDA, Clin Cancer Res 2015)","acyc","26631609","acyc_mda_2015_sequenced",0,65,65,65,65,0,0,0,FALSE,TRUE,"acc_2019",21
+"brca_bccrc","Breast Invasive Carcinoma (British Columbia, Nature 2012)","brca","22495314","brca_bccrc_sequenced",0,65,65,65,65,0,0,0,FALSE,TRUE,"",0
+"prad_eururol_2017","Prostate Adenocarcinoma (SMMU, Eur Urol 2017)","prad","28927585","prad_eururol_2017_sequenced",0,65,65,65,65,0,0,0,FALSE,TRUE,"",0
+"sclc_uc_2024","Small Cell Lung Cancer (UC, Nature 2024)","lung","38480884","sclc_uc_2024_sequenced",0,65,65,65,65,0,1,0,FALSE,TRUE,"",0
+"skcm_mskcc_2014","Melanoma (MSK, NEJM 2014)","skcm","25409260","skcm_mskcc_2014_sequenced",0,64,64,64,64,1,0,1,FALSE,TRUE,"mixed_allen_2018",46
+"sarcoma_ucla_2024","Sarcoma (UCLA, Cell 2024)","soft_tissue","39305899","sarcoma_ucla_2024_sequenced",0,63,63,63,63,0,0,0,FALSE,TRUE,"",0
+"angs_painter_2020","The Angiosarcoma Project (Provisional, July 2020)","angs",NA,"angs_painter_2020_sequenced",0,62,62,62,62,0,0,1,FALSE,TRUE,"angs_project_painter_2018",36
+"chl_sccc_2023","Classical Hodgkins Lymphoma (SCCC, Blood Cancer Discov 2023)","chl","36723991","chl_sccc_2023_sequenced",0,61,61,61,61,0,0,0,FALSE,TRUE,"",0
+"acyc_mskcc_2013","Adenoid Cystic Carcinoma (MSK, Nat Genet 2013)","acyc","23685749","acyc_mskcc_2013_sequenced",0,60,60,60,60,0,0,0,FALSE,TRUE,"acc_2019",60
+"brca_dfci_2020","Metastatic Breast Cancer (DFCI, Cancer Discov 2020)","brca","32404308","brca_dfci_2020_sequenced",0,59,59,59,59,1,1,0,FALSE,TRUE,"",0
+"brca_dldccc_2022","Triple Negative Breast Cancer (DLDCCC, Cancer Discov 2022)","brca","36001024","brca_dldccc_2022_sequenced",0,59,59,59,59,0,0,0,FALSE,TRUE,"",0
+"prad_mich","Metastatic Prostate Adenocarcinoma (MCTP, Nature 2012)","prad","22722839","prad_mich_sequenced",0,59,59,59,59,0,1,0,FALSE,TRUE,"",0
+"dlbc_broad_2012","Diffuse Large B-Cell Lymphoma (Broad, PNAS 2012)","dlbclnos","22343534","dlbc_broad_2012_sequenced",0,58,58,58,58,0,0,0,FALSE,TRUE,"dlbcl_dfci_2018",12
+"prad_broad_2013","Prostate Adenocarcinoma (Broad/Cornell, Cell 2013)","prad","23622249","prad_broad_2013_sequenced",0,57,57,57,57,0,0,0,FALSE,TRUE,"prad_cpcg_2017",41
+"npc_nusingapore","Nasopharyngeal Carcinoma (Singapore, Nat Genet 2014)","npc","24952746","npc_nusingapore_sequenced",0,56,56,56,56,0,0,0,FALSE,TRUE,"",0
+"nbl_ucologne_2015","Neuroblastoma (Broad, Nature 2015)","nbl","26466568","nbl_ucologne_2015_sequenced",0,56,56,56,56,0,0,0,FALSE,TRUE,"",0
+"prad_fhcrc","Prostate Adenocarcinoma (Fred Hutchinson CRC, Nat Med 2016)","prad","26928463","prad_fhcrc_sequenced",0,56,56,56,56,0,0,0,FALSE,TRUE,"",0
+"alal_target_gdc","Acute Leukemias of Ambiguous Lineage (TARGET GDC, 2025)","alal",NA,"alal_target_gdc_sequenced",0,56,56,56,56,0,0,0,FALSE,TRUE,"",0
+"nhl_bcgsc_2013","Diffuse Large B-cell Lymphoma (BCGSC, Blood 2013)","nhl","23699601","nhl_bcgsc_2013_sequenced",0,53,53,53,53,0,0,0,FALSE,TRUE,"",0
+"breast_alpelisib_2020","Breast Cancer (MSK, Nature Cancer 2020)","breast","32864625","breast_alpelisib_2020_sequenced",0,51,10,10,10,0,0,0,FALSE,TRUE,"",0
+"nst_nfosi_ntap","Nerve Sheath Tumors (Johns Hopkins, 2024)","nst","32561749","nst_nfosi_ntap_sequenced",0,51,51,51,51,1,1,0,FALSE,TRUE,"",0
+"prostate_pcbm_swiss_2019","Prostate Cancer Brain Metastases (Bern, Nat Commun. 2022)","prostate","35504881","prostate_pcbm_swiss_2019_sequenced",0,51,51,51,51,1,2,0,FALSE,TRUE,"",0
+"blca_dfarber_mskcc_2014","Bladder Urothelial Carcinoma (DFCI/MSK, Cancer Discov 2014)","blca","25096233","blca_dfarber_mskcc_2014_sequenced",0,50,50,50,50,1,1,0,FALSE,TRUE,"",0
+"brca_aurora_2023","Metastatic Breast Cancer (AURORA US Network, Nat Cancer 2023)","brca","36585450","brca_aurora_2023_sequenced",0,49,49,49,49,3,4,0,FALSE,TRUE,"",0
+"mel_iatlas_riaz_nivolumab_2017","Melanoma (MSK, Cell 2017) - iAtlas Harmonized","mel","29033130","mel_iatlas_riaz_nivolumab_2017_sequenced",0,48,48,48,48,0,3,0,FALSE,TRUE,"mel_ucla_2016",22
+"mbl_sickkids_2016","Medulloblastoma (Sickkids, Nature 2016)","mbl","26760213","mbl_sickkids_2016_sequenced",0,46,46,46,46,0,0,0,FALSE,TRUE,"",0
+"skcm_broad_brafresist_2012","Skin Cutaneous Melanoma(Broad, Cancer Discov 2014)","skcm","24265153","skcm_broad_brafresist_2012_sequenced",0,46,46,46,46,3,2,0,FALSE,TRUE,"",0
+"pcm_msk_2026","Multiple Myeloma CAR-T (MSKCC)","pcm",NA,"pcm_msk_2026_sequenced",0,45,45,45,45,0,0,0,FALSE,TRUE,"",0
+"pcnsl_msk_2024","Primary CNS Lymphoma (MSK, Clin Cancer Res 2024)","pcnsl","38995739","pcnsl_msk_2024_sequenced",0,44,44,44,44,0,0,0,FALSE,TRUE,"",0
+"ctcl_columbia_2015","Cutaneous T Cell Lymphoma (Columbia U, Nat Genet 2015)","nhl","26551667","ctcl_columbia_2015_sequenced",0,43,43,43,43,0,0,0,FALSE,TRUE,"",0
+"rms_nih_2014","Rhabdomyosarcoma (NIH, Cancer Discov 2014)","rms","24436047","rms_nih_2014_sequenced",0,43,43,43,43,0,0,0,FALSE,TRUE,"",0
+"msk_spectrum_tme_2022","Ovarian Cancer - MSK SPECTRUM (MSK, Nature 2022)","ovary","36517593","msk_spectrum_tme_2022_sequenced",0,42,40,40,40,0,0,0,FALSE,TRUE,"",0
+"all_stjude_2013","Hypodiploid Acute Lymphoid Leukemia (St Jude, Nat Genet 2013)","myeloid","23334668","all_stjude_2013_sequenced",0,40,40,40,40,0,0,0,FALSE,TRUE,"pediatric_dkfz_2017",14
+"chol_jhu_2013","Intrahepatic Cholangiocarcinoma (JHU, Nat Genet 2013)","chol","24185509","chol_jhu_2013_sequenced",0,40,40,40,40,0,0,0,FALSE,TRUE,"",0
+"hnsc_mdanderson_2013","Oral Squamous Cell Carcinoma (MD Anderson, Cancer Discov 2013)","hnsc","23619168","hnsc_mdanderson_2013_sequenced",0,40,40,40,40,0,0,0,FALSE,TRUE,"",0
+"mrt_bcgsc_2016","Rhabdoid Cancer (BCGSC, Cancer Cell 2016)","mrt","26977886","mrt_bcgsc_2016_sequenced",0,40,40,40,40,0,0,0,FALSE,TRUE,"",0
+"cscc_hgsc_bcm_2014","Cutaneous Squamous Cell Carcinoma (MD Anderson, Clin Cancer Res 2014)","cscc","25303977","cscc_hgsc_bcm_2014_sequenced",0,39,39,39,39,1,4,0,FALSE,TRUE,"",0
+"wt_target_gdc","Wilms' Tumor (TARGET GDC, 2025)","wt",NA,"wt_target_gdc_sequenced",0,38,38,38,38,0,0,0,FALSE,TRUE,"wt_target_2018_pub",38
+"mel_ucla_2016","Metastatic Melanoma (UCLA, Cell 2016)","mel","26997480","mel_ucla_2016_sequenced",0,38,38,38,38,0,0,1,FALSE,TRUE,"mel_iatlas_hugo_ucla_2016",27
+"mbl_pcgp","Medulloblastoma (PCGP, Nature 2012)","mbl","22722829","mbl_pcgp_sequenced",0,37,37,37,37,0,0,0,FALSE,TRUE,"",0
+"utuc_cornell_baylor_mdacc_2019","Upper Tract Urothelial Carcinoma (Cornell/Baylor/MDACC, Nat Commun 2019)","utuc","31278255","utuc_cornell_baylor_mdacc_2019_sequenced",0,37,37,37,37,0,0,0,FALSE,TRUE,"",0
+"angs_project_painter_2018","The Angiosarcoma Project - Count Me In (Nature Medicine, 2020)","angs","32042194","angs_project_painter_2018_sequenced",0,36,36,36,36,0,0,0,FALSE,TRUE,"angs_painter_2020",36
+"ccrcc_dfci_2019","Clear Cell Renal Cell Carcinoma (DFCI, Science 2019)","ccrcc","29301960","ccrcc_dfci_2019_sequenced",0,35,35,35,35,0,0,0,FALSE,TRUE,"ccrcc_iatlas_choueiri_2016",16
+"luad_mskcc_2015","Lung Adenocarcinoma (MSK, Science 2015)","luad","25765070","luad_mskcc_2015_sequenced",0,35,35,35,35,0,0,0,FALSE,TRUE,"mixed_allen_2018",28
+"normal_skin_melanocytes_2024","Normal Melanocytes (UCSF, Nature 2020)","skin","33029006,39091884,38895302,39975212","normal_skin_melanocytes_2024_sequenced",0,35,24,24,24,0,4,0,FALSE,TRUE,"normal_skin_keratinocytes_2024",11
+"egc_trap_ccr_msk_2023","Esophagogastric Cancer (MSK, Clin Cancer Res 2023)","egc","37406106","egc_trap_ccr_msk_2023_sequenced",0,34,34,34,34,0,0,0,FALSE,TRUE,"",0
+"mel_tsam_liang_2017","Acral Melanoma (TGEN, Genome Res 2017)","mel","28373299","mel_tsam_liang_2017_sequenced",0,34,34,34,34,0,1,0,FALSE,TRUE,"",0
+"blca_cornell_2016","Urothelial Carcinoma (Cornell/Trento, Nat Gen 2016)","blca","27749842","blca_cornell_2016_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"",0
+"brca_pareja_msk_2020","Breast Cancer (MSK, Clinical Cancer Res 2020)","brca","32220886","brca_pareja_msk_2020_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"",0
+"egc_trap_msk_2020","Esophageal Cancer-TRAP Project (MSK, Lancet Oncol 2020)","egc","32437664","egc_trap_msk_2020_sequenced",0,32,31,31,31,0,0,0,FALSE,TRUE,"msk_ch_2020",4
+"gbc_shanghai_2014","Gallbladder Carcinoma (Shanghai, Nat Genet 2014)","gbc","24997986","gbc_shanghai_2014_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"",0
+"gbm_columbia_2019","Glioblastoma (Columbia, Nat Med. 2019)","difg","30742119","gbm_columbia_2019_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"",0
+"hnsc_jhu","Head and Neck Squamous Cell Carcinoma (Johns Hopkins, Science 2011)","hnsc","21798897","hnsc_jhu_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"nccrcc_genentech_2014",2
+"pact_jhu_2011","Cystic Tumor of the Pancreas (Johns Hopkins, PNAS 2011)","pact","22158988","pact_jhu_2011_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"",0
+"tet_nci_2014","Thymic Epithelial Tumors (NCI, Nat Genet 2014)","tet","24974848","tet_nci_2014_sequenced",0,32,32,32,32,0,0,0,FALSE,TRUE,"",0
+"rectal_radiation_msk_2024","Secondary Rectal Cancers (MSK, JAMA Netw Open 2025)","read","40100215","rectal_radiation_msk_2024_sequenced",0,31,17,17,17,0,0,0,FALSE,TRUE,"",0
+"liad_inserm_fr_2014","Hepatocellular Adenoma (INSERM, Cancer Cell 2014)","liad","24735922","liad_inserm_fr_2014_sequenced",0,30,30,30,30,0,0,0,FALSE,TRUE,"",0
+"stad_utokyo","Stomach Adenocarcinoma (U Tokyo, Nat Genet 2014)","stad","24816255","stad_utokyo_sequenced",0,30,30,30,30,0,0,0,FALSE,TRUE,"",0
+"utuc_igbmc_2021","Upper Tract Urothelial Carcinoma (IGBMC, Genome Biology 2021)","utuc","33397444","utuc_igbmc_2021_sequenced",0,30,30,30,30,0,0,0,FALSE,TRUE,"",0
+"coad_caseccc_2015","Colon Adenocarcinoma (CaseCCC, PNAS 2015)","coad","25583493","coad_caseccc_2015_sequenced",0,29,29,29,29,0,0,0,FALSE,TRUE,"",0
+"mcl_idibips_2013","Mantle Cell Lymphoma (IDIBIPS, PNAS 2013)","mcl","24145436","mcl_idibips_2013_sequenced",0,29,29,29,29,0,0,0,FALSE,TRUE,"",0
+"mds_tokyo_2011","Myelodysplasia (UTokyo, Nature 2011)","mds","21909114","mds_tokyo_2011_sequenced",0,29,29,29,29,0,0,0,FALSE,TRUE,"",0
+"sclc_clcgp","Small Cell Lung Cancer (CLCGP, Nat Genet 2012)","sclc","22941188","sclc_clcgp_sequenced",0,29,29,29,29,0,2,0,FALSE,TRUE,"",0
+"lgg_ctf_synodos_2025","Pediatric Low-Grade Glioma (CTF, Acta Neuropathol 2021)","difg","33585982","lgg_ctf_synodos_2025_sequenced",0,29,29,29,29,0,0,0,FALSE,TRUE,"",0
+"crc_hta11_htan_2021","Pre-cancer Colorectal Polyps (HTAN Vanderbilt, Cell 2021)","coadread","34910928","crc_hta11_htan_2021_sequenced",0,28,28,28,28,2,2,1,FALSE,TRUE,"",0
+"mel_iatlas_hugo_ucla_2016","Metastatic Melanoma (UCLA, Cell 2016) - iAtlas Harmonized","mel","26997480","mel_iatlas_hugo_ucla_2016_sequenced",0,27,27,27,27,1,1,1,FALSE,TRUE,"mel_ucla_2016",27
+"um_qimr_2016","Uveal Melanoma (QIMR, Oncotarget 2016)","um","26683228","um_qimr_2016_sequenced",0,26,26,26,26,0,0,0,FALSE,TRUE,"",0
+"acyc_jhu_2016","Adenoid Cystic Carcinoma (JHU, Cancer Prev Res 2016)","acyc","26862087","acyc_jhu_2016_sequenced",0,25,25,25,25,0,0,0,FALSE,TRUE,"acc_2019",25
+"lihc_riken","Liver Hepatocellular Carcinoma (RIKEN, Nat Genet 2012)","hcc","22634756","lihc_riken_sequenced",0,25,25,25,25,0,0,0,FALSE,TRUE,"",0
+"skcm_broad_dfarber","Melanoma (Broad/Dana Farber, Nature 2012)","skcm","22622578","skcm_broad_dfarber_sequenced",0,25,25,25,25,0,0,1,FALSE,TRUE,"skcm_broad",23
+"cscc_ranson_2022","Cutaneous Squamous Cell Carcinoma (UOW, Front Oncol 2022)","cscc","35982973","cscc_ranson_2022_sequenced",0,25,25,25,25,2,1,1,FALSE,TRUE,"",0
+"gist_msk_2025","Gastrointestinal Stromal Tumor (MSK 2025)","gist",NA,"gist_msk_2025_sequenced",0,25,25,25,25,0,0,0,FALSE,TRUE,"msk_ch_2020",2
+"brca_iatlas_anders_2022","Metastatic Triple Negative Breast Cancer (UNC Phase II Trial, J Immunother Cancer 2022) - iAtlas Harmonized","brca","35121644","brca_iatlas_anders_2022_sequenced",0,25,25,25,25,1,0,0,FALSE,TRUE,"nccrcc_genentech_2014",6
+"acyc_sanger_2013","Adenoid Cystic Carcinoma (Sanger/MDA, JCI 2013)","acyc","23778141","acyc_sanger_2013_sequenced",0,24,24,24,24,0,0,0,FALSE,TRUE,"acc_2019",24
+"lgg_ucsf_2014","Low-Grade Gliomas (UCSF, Science 2014)","difg","24336570","lgg_ucsf_2014_sequenced",0,23,23,23,23,1,0,1,FALSE,TRUE,"",0
+"paac_jhu_2014","Acinar Cell Carcinoma of the Pancreas (JHU, J Pathol 2014)","paac","24293293","paac_jhu_2014_sequenced",0,23,23,23,23,0,0,0,FALSE,TRUE,"",0
+"bfn_duke_nus_2015","Breast Fibroepithelial Tumors (Duke-NUS, Nat Genet 2015)","bfn","26437033","bfn_duke_nus_2015_sequenced",0,22,22,22,22,0,0,0,FALSE,TRUE,"",0
+"plmeso_nyu_2015","Pleural Mesothelioma (NYU, Cancer Res 2015)","plmeso","25488749","plmeso_nyu_2015_sequenced",0,22,22,22,22,0,0,0,FALSE,TRUE,"",0
+"schw_ctf_synodos_2025","Schwannoma (Children's Tumor Foundation, Acta Neuropathologica 2020)","schw","33025139","schw_ctf_synodos_2025_sequenced",0,22,22,22,22,2,0,0,FALSE,TRUE,"",0
+"stad_uhongkong","Stomach Adenocarcinoma (UHK, Nat Genet 2011)","stad","22037554","stad_uhongkong_sequenced",0,22,22,22,22,0,0,0,FALSE,TRUE,"stad_pfizer_uhongkong",3
+"ucs_jhu_2014","Uterine Carcinosarcoma (Johns Hopkins, Nat Commun 2014)","ucs","25233892","ucs_jhu_2014_sequenced",0,22,22,22,22,0,0,0,FALSE,TRUE,"",0
+"desm_broad_2015","Desmoplastic Melanoma (Broad Institute, Nat Genet 2015)","desm","26343386","desm_broad_2015_sequenced",0,20,20,20,20,0,1,0,FALSE,TRUE,"",0
+"mbc_msk_2021","Metaplastic Breast Cancer (MSK,NPJ Breast Cancer 2021)","mbc","33863915","mbc_msk_2021_sequenced",0,19,5,5,5,0,0,0,FALSE,TRUE,"",0
+"paad_msk_2025","Pancreatic Adenocarcinoma (MSK, 2025)","paad",NA,"paad_msk_2025_sequenced",0,19,12,12,12,0,0,0,FALSE,TRUE,"",0
+"histiocytosis_cobi_msk_2019","Histiocytosis Cobimetinib (MSK, Nature 2019)","hdcn","30867592","histiocytosis_cobi_msk_2019_sequenced",0,18,14,14,14,0,0,0,FALSE,TRUE,"hdcn_msk_2025",11
+"nsclc_mskcc_2015","Non-Small Cell Lung Cancer (MSK, Science 2015)","nsclc","25765070","nsclc_mskcc_2015_sequenced",0,16,16,16,16,0,0,0,FALSE,TRUE,"",0
+"uccc_nih_2017","Uterine Clear Cell Carcinoma (NIH, Cancer 2017)","uccc","28485815","uccc_nih_2017_sequenced",0,16,16,16,16,0,0,0,FALSE,TRUE,"",0
+"ccrcc_iatlas_choueiri_2016","Metastatic Renal Clear Cell Carcinoma (Phase 1 Biomarker Trial, Clin Cancer Res. 2016) - iAtlas Harmonized","ccrcc","27169994","ccrcc_iatlas_choueiri_2016_sequenced",0,16,16,16,16,0,0,0,FALSE,TRUE,"ccrcc_dfci_2019",16
+"chol_nccs_2013","Cholangiocarcinoma (National Cancer Centre of Singapore, Nat Genet 2013)","chol","24185513","chol_nccs_2013_sequenced",0,15,15,15,15,0,0,0,FALSE,TRUE,"",0
+"normal_skin_keratinocytes_2024","Normal Keratinocytes (UCSF, BioRxiv 2024)","skin","39091884","normal_skin_keratinocytes_2024_sequenced",0,15,15,15,15,0,0,0,FALSE,TRUE,"normal_skin_melanocytes_2024",11
+"vsc_cuk_2018","Squamous Cell Carcinoma of the Vulva (CUK, Exp Mol Med 2018)","vsc","29422544","vsc_cuk_2018_sequenced",0,15,15,15,15,0,0,0,FALSE,TRUE,"",0
+"nhl_bcgsc_2011","Non-Hodgkin Lymphoma (BCGSC, Nature 2011)","nhl","21796119","nhl_bcgsc_2011_sequenced",0,14,14,14,14,0,0,0,FALSE,TRUE,"",0
+"acbc_mskcc_2015","Adenoid Cystic Carcinoma of the Breast (MSK, J Pathol. 2015)","acbc","26095796","acbc_mskcc_2015_sequenced",0,12,12,12,12,0,0,0,FALSE,TRUE,"acc_2019",12
+"gct_msk_2020","Germ Cell Tumors and Shared Leukemias (MSK, J Clin Invest 2020)","testis","32897884","gct_msk_2020_sequenced",0,11,5,5,5,0,0,0,FALSE,TRUE,"",0
+"ucec_msk_dacruzpaula_2025","Evolution and co-occurrence of PI3K pathway gene mutations in endometrial carcinoma molecular subtypes at the single-cell level","ucec",NA,"ucec_msk_dacruzpaula_2025_sequenced",0,11,11,11,11,0,0,0,FALSE,TRUE,"",0
+"acyc_mgh_2016","Adenoid Cystic Carcinoma (MGH, Nat Gen 2016)","acyc","26829750","acyc_mgh_2016_sequenced",0,10,10,10,10,0,0,0,FALSE,TRUE,"",0
+"ccrcc_irc_2014","Kidney Renal Clear Cell Carcinoma (IRC, Nat Genet 2014)","ccrcc","24487277","ccrcc_irc_2014_sequenced",0,10,10,10,10,0,0,0,FALSE,TRUE,"",0
+"normal_skin_fibroblast_2024","Normal Fibroblasts (UCSF, BioRxiv 2024)","skin","39091884","normal_skin_fibroblast_2024_sequenced",0,10,8,8,8,0,0,0,FALSE,TRUE,"normal_skin_keratinocytes_2024",8
+"panet_jhu_2011","Pancreatic Neuroendocrine Tumors (Johns Hopkins University, Science 2011)","panet","21252315","panet_jhu_2011_sequenced",0,10,10,10,10,0,0,0,FALSE,TRUE,"",0
+"pcnsl_mayo_2015","Primary Central Nervous System Lymphoma (Mayo Clinic, Clin Cancer Res 2015)","pcnsl","25991819","pcnsl_mayo_2015_sequenced",0,10,10,10,10,0,0,0,FALSE,TRUE,"",0
+"panet_shanghai_2013","Insulinoma (Shanghai, Nat Commun 2013)","panet","24326773","panet_shanghai_2013_sequenced",0,10,10,10,10,0,0,0,FALSE,TRUE,"",0
+"sclc_cancercell_gardner_2017","Small-Cell Lung Cancer (Multi-Institute, Cancer Cell 2017)","sclc","28196596","sclc_cancercell_gardner_2017_sequenced",0,10,10,10,10,0,0,0,FALSE,TRUE,"",0
+"nfib_ctf_biobank_2025","Cutaneous Neurofibroma Data Resource (CTF, Scientific Data 2021)","nfib","33585982","nfib_ctf_biobank_2025_sequenced",0,10,10,10,10,0,3,2,FALSE,TRUE,"",0
+"ihch_ismms_2015","Intrahepatic Cholangiocarcinoma (Mount Sinai 2015)","ihch","25608663","ihch_ismms_2015_sequenced",0,8,8,8,8,0,0,0,FALSE,TRUE,"",0
+"chol_nus_2012","Cholangiocarcinoma (National University of Singapore, Nat Genet 2012)","chol","22561520","chol_nus_2012_sequenced",0,8,8,8,8,0,0,0,FALSE,TRUE,"",0
+"lung_smc_2016","Lung Cancer (SMC, Cancer Research 2016)","lung","27634761","lung_smc_2016_sequenced",0,6,6,6,6,0,0,0,FALSE,TRUE,"",0
+"msk_impact_50k_2026","MSK-IMPACT 50K Clinical Sequencing Cohort (MSK, Cancer Cell 2026)","mixed","41895280","msk_impact_50k_2026_sequenced",0,48179,0,0,0,0,0,0,FALSE,FALSE,"",0
+"msk_ch_2023","Cancer Therapy and Clonal Hematopoiesis (MSK, Blood Adv 2023)","mixed","38147626","msk_ch_2023_sequenced",0,42714,0,0,0,0,0,0,FALSE,FALSE,"",0
+"msk_met_2021","MSK MetTropism (MSK, Cell 2021)","mixed","35120664","msk_met_2021_sequenced",0,25775,0,0,0,0,0,0,FALSE,FALSE,"",0
+"msk_chord_2024","MSK-CHORD (MSK, Nature 2024)","mixed","39506116","msk_chord_2024_sequenced",0,24950,0,0,0,0,0,0,FALSE,FALSE,"",0
+"msk_impact_2017","MSK-IMPACT Clinical Sequencing Cohort (MSK, Nat Med 2017)","mixed","28481359","msk_impact_2017_sequenced",0,10336,0,0,0,0,0,0,FALSE,FALSE,"",0
+"sarcoma_msk_2022","Soft Tissue and Bone Sarcoma (MSK, Nat Commun 2022)","soft_tissue","35705558","sarcoma_msk_2022_sequenced",0,7494,0,0,0,0,0,0,FALSE,FALSE,"",0
+"crc_msk_2026","Colorectal Adenocarcinoma (MSK, 2026)","read",NA,"crc_msk_2026_sequenced",0,6789,0,0,0,0,0,0,FALSE,FALSE,"",0
+"msk_ctdna_vte_2024","MSK ctDNA Sequencing Cohort (MSK, Nature Medicine 2024)","mixed","39147831","msk_ctdna_vte_2024_sequenced",0,5567,0,0,0,0,0,0,FALSE,FALSE,"",0
+"breast_msk_2026","CCNE1 Amplifications in Breast Cancer (MSK, 2026)","breast",NA,"breast_msk_2026_sequenced",0,5447,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pancan_mimsi_msk_2024","Mixed Tumors - MiMSI Cohort (MSK, Nat Commun 2024)","mixed","39746944","pancan_mimsi_msk_2024_sequenced",0,5020,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mycf_msk_2026","MYC Family Amplifications in MSK-IMPACT Solid Tumors (MSK, 2026)","mixed",NA,"mycf_msk_2026_sequenced",0,3419,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mds_iwg_2022","Myelodysplastic Syndromes (MDS IWG, IPSSM, NEJM Evidence 2022)","mds",NA,"mds_iwg_2022_sequenced",0,3323,0,0,0,0,0,0,FALSE,FALSE,"",0
+"breast_msk_2025","Breast Cancer (MSK, Nat Genet 2025)","brca","40379787","breast_msk_2025_sequenced",0,3116,0,0,0,0,0,0,FALSE,FALSE,"",0
+"brca_metabric","Breast Cancer (METABRIC, Nature 2012 & Nat Commun 2016)","brca","27161491,30867590,22522925","brca_metabric_sequenced",0,2433,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pdac_msk_2024","Pancreatic Adenocarcinoma (MSK, Nat Med 2024)","pancreas","39753968","pdac_msk_2024_sequenced",0,2336,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prostate_msk_2024","Prostate Cancer (MSK, Clin Cancer Res 2024)","prostate","38949888","prostate_msk_2024_sequenced",0,2257,0,0,0,0,0,0,FALSE,FALSE,"",0
+"sarcoma_mskcc_2022","Sarcoma (MSK, Nat Commun. 2022)","soft_tissue","35705560","sarcoma_mskcc_2022_sequenced",0,2138,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_msk_stopsack_2021","Race Differences in Prostate Cancer (MSK, 2021)","prad","34667026","prad_msk_stopsack_2021_sequenced",0,2069,0,0,0,0,0,0,FALSE,FALSE,"",0
+"heme_msk_impact_2022","MSK-IMPACT Heme Tumors (MSK, 2022)","mixed",NA,"heme_msk_impact_2022_sequenced",0,1937,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ucec_ancestry_cds_msk_2023","Endometrial Cancer (MSK, Cancer Discovery 2023)","ucec","37651310","ucec_ancestry_cds_msk_2023_sequenced",0,1882,0,0,0,0,0,0,FALSE,FALSE,"",0
+"breast_msk_2018","Breast Cancer (MSK, Cancer Cell 2018)","breast","30205045","breast_msk_2018_sequenced",0,1756,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ccle_broad_2025","Cancer Cell Line Encyclopedia (Broad, Nat Rev Cancer 2025)","mixed","39468210","ccle_broad_2025_sequenced",0,1746,1746,1746,1746,24,33,7,TRUE,FALSE,"",0
+"tmb_mskcc_2018","TMB and Immunotherapy (MSK, Nat Genet 2019)","mixed","30643254","tmb_mskcc_2018_sequenced",0,1661,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ccle_broad_2019","Cancer Cell Line Encyclopedia (Broad, 2019)","mixed","31068700,31978347","ccle_broad_2019_sequenced",0,1570,1570,1570,1570,26,28,11,TRUE,FALSE,"",0
+"crc_eo_2020","Colorectal Cancer (MSK, JNCI 2021)","bowel","34405229","crc_eo_2020_sequenced",0,1516,3,3,3,0,0,0,FALSE,FALSE,"",0
+"prad_cdk12_mskcc_2020","Prostate Adenocarcinoma (MSK, Eur Urol 2020)","prad","32317181","prad_cdk12_mskcc_2020_sequenced",0,1465,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_pik3r1_msk_2021","Prostate Adenocarcinoma (MSK, Clin Cancer Res. 2022)","prad","35670774","prad_pik3r1_msk_2021_sequenced",0,1417,0,0,0,0,0,0,FALSE,FALSE,"",0
+"hcc_msk_2024","Hepatocellular Carcinoma (MSK, Clin Cancer Res 2024)","hcc","38864854","hcc_msk_2024_sequenced",0,1370,0,0,0,0,0,0,FALSE,FALSE,"",0
+"biliary_tract_msk_2026","Biliary Tract Cancers (MSK, Clin Cancer Res 2026)","biliary_tract","42360806","biliary_tract_msk_2026_sequenced",0,1254,0,0,0,0,0,0,FALSE,FALSE,"",0
+"paired_bladder_2022","Bladder Cancer (MSK, Cell Reports 2022)","bladder","36543146","paired_bladder_2022_sequenced",0,1244,0,0,0,0,0,0,FALSE,FALSE,"",0
+"nsclc_ctdx_msk_2022","Metastatic Non-Small Cell Lung Cancer (MSK, Nature Medicine 2022)","nsclc","36357680","nsclc_ctdx_msk_2022_sequenced",0,1127,0,0,0,0,0,0,FALSE,FALSE,"",0
+"breast_ink4_msk_2021","Metastatic Breast Cancer (MSK, Cancer Discovery 2022)","breast","34544752","breast_ink4_msk_2021_sequenced",0,1116,0,0,0,0,0,0,FALSE,FALSE,"",0
+"crc_msk_2017","Metastatic Colorectal Cancer (MSK, Cancer Cell 2018)","coadread","29316426","crc_msk_2017_sequenced",0,1099,0,0,0,0,0,0,FALSE,FALSE,"",0
+"cellline_ccle_broad","Cancer Cell Line Encyclopedia (Novartis/Broad, Nature 2012)","mixed","22460905","cellline_ccle_broad_sequenced",0,1020,0,1020,0,0,0,0,TRUE,FALSE,"",0
+"glioma_mskcc_2019","Glioma (MSK, Clin Cancer Res 2019)","difg","31263031","glioma_mskcc_2019_sequenced",0,924,0,0,0,0,0,0,FALSE,FALSE,"",0
+"egc_msk_2023","Esophagogastric Cancer (MSK, J Natl Cancer Inst 2023)","stomach","37699004","egc_msk_2023_sequenced",0,902,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lung_msk_2017","Non-Small Cell Cancer (MSK, Cancer Discov 2017)","luad","28336552","lung_msk_2017_sequenced",0,860,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mel_mskimpact_2020","Melanoma (MSK, Clin Cancer Res 2021)","skcm","33509808","mel_mskimpact_2020_sequenced",0,696,0,0,0,0,0,0,FALSE,FALSE,"",0
+"rectal_msk_2022","Rectal Cancer (MSK, Nature Medicine 2022)","bowel","35970919","rectal_msk_2022_sequenced",0,692,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ccle_genentech_2014","Cancer Cell Line Encyclopedia (Genentech, Nat biotech 2014)","mixed","25485619","ccle_genentech_2014_sequenced",0,675,675,675,675,11,10,0,TRUE,FALSE,"",0
+"msk_ch_ped_2021","Cancer Therapy and Clonal Hematopoiesis (MSK, Clin Cancer Res 2022)","mixed","35078859","msk_ch_ped_2021_sequenced",0,657,0,0,0,0,0,0,FALSE,FALSE,"",0
+"msk_access_2021","MSK-IMPACT and MSK-ACCESS Mixed Cohort (MSK, Nat Commun 2021)","mixed","34145282","msk_access_2021_sequenced",0,617,0,0,0,0,0,0,FALSE,FALSE,"",0
+"luad_mskcc_2020","Lung Adenocarcinoma (MSK, J Thorac Oncol 2020)","luad","32791233","luad_mskcc_2020_sequenced",0,604,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pancan_hcmi_2025","Pan-cancer Analysis of Organoid Samples (HCMI, 2025)","mixed",NA,"pancan_hcmi_2025_sequenced",0,592,592,592,592,5,9,4,TRUE,FALSE,"",0
+"gist_msk_2022","Gastrointestinal Stromal Tumor (MSK, NPJ Precis Oncol 2023)","gist","36593350","gist_msk_2022_sequenced",0,499,0,0,0,0,0,0,FALSE,FALSE,"",0
+"egc_mskcc_2020","Esophageal/Stomach Cancer (MSK, 2020)","stomach","33795256","egc_mskcc_2020_sequenced",0,487,0,0,0,0,0,0,FALSE,FALSE,"",0
+"crc_apc_impact_2020","Colorectal Cancer (MSK, Gastroenterology 2020)","coadread","32730818","crc_apc_impact_2020_sequenced",0,471,0,0,0,0,0,0,FALSE,FALSE,"",0
+"gist_msk_2023","Gastrointestinal Stromal Tumors (MSK, Clin Cancer Res 2023)","gist","37477937","gist_msk_2023_sequenced",0,469,0,0,0,0,0,0,FALSE,FALSE,"",0
+"brca_msk_2025","Breast Carcinoma (MSK, NPJ Precis Oncol 2025)","brca",NA,"brca_msk_2025_sequenced",0,462,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_mskcc_2017","Prostate Cancer (MSK, JCO Precis Oncol 2017)","prad","28825054","prad_mskcc_2017_sequenced",0,451,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lms_msk_2024","Leiomyosarcoma  (MSK, Clin Cancer Res 2024)","mixed","38488807","lms_msk_2024_sequenced",0,433,0,0,0,0,0,0,FALSE,FALSE,"",0
+"luad_msk_npjpo_2021","Lung Adenocarcinoma (MSK, NPJ Precision Oncology 2021)","luad","34290393","luad_msk_npjpo_2021_sequenced",0,426,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_mcspc_mskcc_2020","Metastatic castration-sensitive prostate cancer (MSK, Clin Cancer Res 2020)","prad","32220891","prad_mcspc_mskcc_2020_sequenced",0,424,0,0,0,0,0,0,FALSE,FALSE,"",0
+"soft_tissue_msk_2025","Soft Tissue Sarcoma (MSK, 2025)","soft_tissue",NA,"soft_tissue_msk_2025_sequenced",0,421,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ihch_msk_2021","Intrahepatic Cholangiocarcinoma (MSK, Hepatology 2021)","ihch","33765338","ihch_msk_2021_sequenced",0,412,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pancreas_ctdna_msk_2025","Pancreatic Cancer cfDNA (MSK, J Natl Cancer Inst 2025)","paad","40511613","pancreas_ctdna_msk_2025_sequenced",0,412,0,0,0,0,0,0,FALSE,FALSE,"",0
+"bladder_msk_2023","Bladder Cancer (MSK, Clin Cancer Res 2023)","bladder","37682528","bladder_msk_2023_sequenced",0,400,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pancreas_msk_2024","Pancreatic Cancer (MSK, Cancer Cell 2024)","pancreas","39214094","pancreas_msk_2024_sequenced",0,395,0,0,0,0,0,0,FALSE,FALSE,"",0
+"egc_msk_2026","Esophagogastric Adenocarcinoma (MSK, JAMA Surg 2026)","egc","42555007","egc_msk_2026_sequenced",0,377,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mbn_msk_2024","Diffuse Large B-Cell Lymphoma (MSK, Haematologica 2024)","mbn","38497151","mbn_msk_2024_sequenced",0,363,0,0,0,0,0,0,FALSE,FALSE,"",0
+"egc_msk_2017","Metastatic Esophagogastric Cancer (MSK, Cancer Discovery 2017)","egc","29122777","egc_msk_2017_sequenced",0,305,0,0,0,0,0,0,FALSE,FALSE,"",0
+"rectal_msk_2019","Rectal Cancer (MSK,Nature Medicine 2019)","coadread","31591597","rectal_msk_2019_sequenced",0,300,0,0,0,0,0,0,FALSE,FALSE,"",0
+"es_dsrct_msk_2023","Ewing Sarcoma (MSK, Cancer Research 2024)","es","38335254","es_dsrct_msk_2023_sequenced",0,277,0,0,0,0,0,0,FALSE,FALSE,"",0
+"appendiceal_msk_2022","Appendiceal Cancer (MSK, J Clin Oncol 2022)","apad","36493333","appendiceal_msk_2022_sequenced",0,273,0,0,0,0,0,0,FALSE,FALSE,"",0
+"brca_msk_erbb2_2026","HER2-Low and HER2-Null Metastatic Breast Cancers treated with T-DXd (MSK, Clinical Cancer Research 2026)","breast",NA,"brca_msk_erbb2_2026_sequenced",0,272,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lung_msk_mind_2020","Lung Adenocarcinoma (MSK Mind,Nature Cancer 2022)","lung","36038778","lung_msk_mind_2020_sequenced",0,247,0,0,0,0,0,0,FALSE,FALSE,"",0
+"nsclc_pd1_msk_2018","Non-Small Cell Lung Cancer (MSK, J Clin Oncol 2018)","nsclc","29337640","nsclc_pd1_msk_2018_sequenced",0,240,0,0,0,0,0,0,FALSE,FALSE,"",0
+"egc_msk_tp53_ccr_2022","Esophagogastric Cancer (MSK, Clin Cancer Res 2022)","egc","35377946","egc_msk_tp53_ccr_2022_sequenced",0,237,0,0,0,0,0,0,FALSE,FALSE,"",0
+"bm_nsclc_mskcc_2023","Non-Small Cell Lung Cancer Brain Metastasis (MSK, Nat Commun 2023)","nsclc","37591896","bm_nsclc_mskcc_2023_sequenced",0,233,0,0,0,0,0,0,FALSE,FALSE,"",0
+"gbc_mskcc_2022","Gallbladder Cancer (MSK, 2022)","gbc","36228155","gbc_mskcc_2022_sequenced",0,233,0,0,0,0,0,0,FALSE,FALSE,"",0
+"rms_msk_2026","ecDNA in Rhabdomyosarcoma (MSK, 2026)","rms",NA,"rms_msk_2026_sequenced",0,220,0,0,0,0,0,0,FALSE,FALSE,"",0
+"sarc_mskcc","Sarcoma (MSKCC/Broad, Nat Genet 2010)","soft_tissue","20601955","sarc_mskcc_sequenced",0,207,0,0,0,0,0,0,FALSE,FALSE,"",0
+"blca_msk_2025","Bladder Cancer (MSK, Eur Urol Open Sci 2025)","blca","40256659","blca_msk_2025_sequenced",0,201,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ihch_mskcc_2020","Intrahepatic Cholangiocarcinoma (MSK, Clin Cancer Res 2021)","ihch","33963001","ihch_mskcc_2020_sequenced",0,199,0,0,0,0,0,0,FALSE,FALSE,"",0
+"chol_msk_2018","Cholangiocarcinoma (MSK, Clin Cancer Res 2018)","chol","29848569","chol_msk_2018_sequenced",0,192,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ucec_msk_2018","Endometrial Cancer (MSK, 2018)","ucec","30068706","ucec_msk_2018_sequenced",0,189,0,0,0,0,0,0,FALSE,FALSE,"",0
+"blca_msk_2024","Bladder Urothelial Carcinoma SWOG S1314 Trial (MSK, JCO Precis Oncol 2024)","blca","39499893","blca_msk_2024_sequenced",0,184,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ucec_ccr_msk_2022","Endometrial Carcinoma MSI (MSK, Clin Cancer Res 2022)","ucec","35849120","ucec_ccr_msk_2022_sequenced",0,181,0,0,0,0,0,0,FALSE,FALSE,"",0
+"cervix_msk_2023","Cervical Cancer (MSK, Clin Cancer Res 2023)","cervix","37643132","cervix_msk_2023_sequenced",0,177,0,0,0,0,0,0,FALSE,FALSE,"",0
+"nbl_msk_2023","Pediatric Neuroblastoma (MSK, Nat Genet 2023)","nbl","37169874","nbl_msk_2023_sequenced",0,176,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lung_msk_pdx","Thoracic PDX (MSK, Provisional)","lung",NA,"lung_msk_pdx_sequenced",0,172,4,4,4,0,0,0,TRUE,FALSE,"",0
+"makeanimpact_ccr_2023","MSK Make-An-IMPACT (MSK, Clin Cancer Res 2023)","mixed","36862133","makeanimpact_ccr_2023_sequenced",0,167,0,0,0,0,0,0,FALSE,FALSE,"",0
+"luad_tsp","Lung Adenocarcinoma (TSP, Nature 2008)","luad","18948947","luad_tsp_sequenced",0,163,0,0,0,0,0,0,FALSE,FALSE,"",0
+"bowel_colitis_msk_2022","Colorectal Adenocarcinoma (MSK, Nat Commun 2022)","bowel","36611031","bowel_colitis_msk_2022_sequenced",0,161,0,0,0,0,0,0,FALSE,FALSE,"",0
+"hnc_mskcc_2016","Recurrent and Metastatic Head & Neck Cancer (MSK, JAMA Oncol 2016)","head_neck","27442865","hnc_mskcc_2016_sequenced",0,151,0,0,0,0,0,0,FALSE,FALSE,"",0
+"brca_mapk_hp_msk_2021","MAPK on resistance to anti-HER2 therapy for breast cancer (MSK, Nat Commun. 2022)","brca","34795269","brca_mapk_hp_msk_2021_sequenced",0,145,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lipo_msk_2024","Well-Differentiated and Dedifferentiated Liposarcoma Histologic Subvariants (MSK, 2024)","lipo",NA,"lipo_msk_2024_sequenced",0,140,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mtnn_msk_2022","Mature T and NK Neoplasms (MSK, Blood Adv 2023)","mtnn","37078708","mtnn_msk_2022_sequenced",0,132,0,0,0,0,0,0,FALSE,FALSE,"",0
+"hcc_mskimpact_2018","Hepatocellular Carcinoma (MSK, Clin Cancer Res 2018)","hcc","30373752","hcc_mskimpact_2018_sequenced",0,127,0,0,0,0,0,0,FALSE,FALSE,"",0
+"cfdna_msk_2019","Mixed cfDNA (MSK, Nature Medicine 2019)","mixed","31768066","cfdna_msk_2019_sequenced",0,124,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_msk_2025","Prostate Adenocarcinoma (MSK, 2025)","prad",NA,"prad_msk_2025_sequenced",0,120,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lgsoc_mapk_msk_2022","Low-Grade Serous Ovarian Cancer (MSK, Clin Cancer Res 2022)","lgsoc","35443055","lgsoc_mapk_msk_2022_sequenced",0,119,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mixed_cfdna_msk_2020","Mixed cfDNA (MSK, Genome Med 2021)","mixed","34059130","mixed_cfdna_msk_2020_sequenced",0,118,0,0,0,0,0,0,FALSE,FALSE,"",0
+"bladder_msk_2024","Bladder Cancer (MSK, Eur Urol 2024)","bladder","39550333","bladder_msk_2024_sequenced",0,112,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mixed_kunga_msk_2022","Pediatric Pancan Tumors (MSK,Nat Commun. 2022)","mixed","35585047","mixed_kunga_msk_2022_sequenced",0,112,0,0,0,0,0,0,FALSE,FALSE,"",0
+"blca_mskcc_solit_2014","Bladder Cancer (MSK, Eur Urol 2014)","blca","25092538","blca_mskcc_solit_2014_sequenced",0,109,0,0,0,0,0,0,FALSE,FALSE,"",0
+"usarc_msk_2020","Uterine Sarcoma/Mesenchymal (MSK, Clin Cancer Res 2020)","usarc","32299819","usarc_msk_2020_sequenced",0,107,0,0,0,0,0,0,FALSE,FALSE,"",0
+"summit_2018","SUMMIT - Neratinib Basket Study (Multi-Institute, Nature 2018)","mixed","29420467","summit_2018_sequenced",0,106,0,0,0,0,0,0,FALSE,FALSE,"",0
+"blca_nmibc_2017","Nonmuscle Invasive Bladder Cancer (MSK Eur Urol 2017)","blca","28583311","blca_nmibc_2017_sequenced",0,105,0,0,0,0,0,0,FALSE,FALSE,"",0
+"braf_msk_impact_2024","BRAF Fusions - IMPACT Clinical Sequencing Cohort (MSK, Clin Cancer Res 2024)","mixed","38922339","braf_msk_impact_2024_sequenced",0,105,0,0,0,0,0,0,FALSE,FALSE,"",0
+"gbm_mayo_pdx_sarkaria_2019","Brain Tumor PDXs (Mayo Clinic, Clin Cancer Res 2020)","difg","31852831","gbm_mayo_pdx_sarkaria_2019_sequenced",0,104,104,104,104,0,0,0,TRUE,FALSE,"",0
+"gbc_msk_2018","Gallbladder Cancer (MSK, Cancer 2018)","gbc","30427539","gbc_msk_2018_sequenced",0,101,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pan_pdo_wcm_2026","Pan-Cancer Patient-Derived Organoids (WCM, 2026)","mixed",NA,"pan_pdo_wcm_2026_sequenced",0,99,99,99,99,0,1,2,TRUE,FALSE,"",0
+"blca_mskcc_solit_2012","Bladder Cancer (MSK, J Clin Onco 2013)","blca","23897969","blca_mskcc_solit_2012_sequenced",0,97,0,0,0,0,0,0,FALSE,FALSE,"",0
+"luad_mskimpact_2021","Lung Adenocarcinoma (MSK, 2021)","luad",NA,"luad_mskimpact_2021_sequenced",0,93,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ptad_msk_2024","Pituitary Adenoma (MSK, Acta Neuropathologica 2024)","ptad","38758238","ptad_msk_2024_sequenced",0,92,0,0,0,0,0,0,FALSE,FALSE,"",0
+"utuc_mskcc_2015","Upper Tract Urothelial Cancer (MSK, Eur Urol 2015)","utuc","26278805","utuc_mskcc_2015_sequenced",0,83,0,0,0,0,0,0,FALSE,FALSE,"",0
+"sarcoma_msk_2023","Sarcoma (MSK, J Pathol 2023)","mixed","37350195","sarcoma_msk_2023_sequenced",0,82,0,0,0,0,0,0,FALSE,FALSE,"",0
+"dsrct_msk_2026","Desmoplastic Small Round Cell Tumors (MSK, 2026)","dsrct",NA,"dsrct_msk_2026_sequenced",0,82,0,0,0,0,0,0,FALSE,FALSE,"",0
+"rbl_mskcc_2020","Retinoblastoma (MSK, Cancers 2021)","rbl","33466343","rbl_mskcc_2020_sequenced",0,81,0,0,0,0,0,0,FALSE,FALSE,"",0
+"panet_msk_2018","Metastatic Pancreatic Neuroendocrine Tumor (MSK, JCO Precis Oncol 2018)","panet","30687805","panet_msk_2018_sequenced",0,80,0,0,0,0,0,0,FALSE,FALSE,"",0
+"crc_orion_2024","Colorectal Adenocarcinoma (DFCI/Orion, BioRxiv 2024)","bowel","39386479","crc_orion_2024_sequenced",0,74,0,0,0,0,0,0,FALSE,FALSE,"",0
+"difg_msk_2023","IDH-mutated Diffuse Glioma (MSK, Clin Cancer Res 2024)","difg","37910594","difg_msk_2023_sequenced",0,73,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mixed_selpercatinib_2020","Mixed Tumors Selpercatinib RET Trial (MSK, Nat Commun. 2022)","mixed","35304457","mixed_selpercatinib_2020_sequenced",0,71,0,0,0,0,0,0,FALSE,FALSE,"",0
+"coadread_mskcc","Colorectal Adenocarcinoma Triplets (MSK, Genome Biol 2014)","coadread","25164765","coadread_mskcc_sequenced",0,69,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ucs_msk_2024","Endometrial Carcinoma (MSK, Molecular Oncology 2024)","ucec","39031567","ucs_msk_2024_sequenced",0,69,0,0,0,0,0,0,FALSE,FALSE,"",0
+"mixed_impact_subset_2022","Pan-Cancer MSK-IMPACT MET Validation Cohort (MSK 2022)","mixed","36044468","mixed_impact_subset_2022_sequenced",0,69,0,0,0,0,0,0,FALSE,FALSE,"",0
+"brca_mskcc_2019","Breast Cancer (MSK, NPJ Breast Cancer 2019)","brca","31552290","brca_mskcc_2019_sequenced",0,68,0,0,0,0,0,0,FALSE,FALSE,"",0
+"nsclc_msk_2026","Lung Adenocarcinoma (MSK, 2026)","luad",NA,"nsclc_msk_2026_sequenced",0,68,0,0,0,0,0,0,FALSE,FALSE,"",0
+"skcm_vanderbilt_mskcc_2015","Metastatic Melanoma (MSK, JCO Precis Oncol 2017)","skcm","32913971","skcm_vanderbilt_mskcc_2015_sequenced",0,66,0,0,0,0,0,0,FALSE,FALSE,"",0
+"pancan_pdx_uthsa_2023","Pediatric solid tumor PDXs (UTHSA, Nat Commun 2023)","mixed","37990009","pancan_pdx_uthsa_2023_sequenced",0,65,65,65,65,0,0,0,TRUE,FALSE,"",0
+"crc_nigerian_2020","Disparities in metastatic colorectal cancer between Africans and Americans (MSK, 2020)","coadread","34819518","crc_nigerian_2020_sequenced",0,64,0,0,0,0,0,0,FALSE,FALSE,"",0
+"urcc_mskcc_2016","Unclassified Renal Cell Carcinoma (MSK, Nature 2016)","urcc","27713405","urcc_mskcc_2016_sequenced",0,62,0,0,0,0,0,0,FALSE,FALSE,"",0
+"cellline_nci60","NCI-60 Cell Lines (NCI, Cancer Res 2012)","mixed","22802077","cellline_nci60_sequenced",0,60,60,60,60,1,1,0,TRUE,FALSE,"",0
+"pancan_ped_mai_msk_2025","Pediatric Tumors (MSK, 2025)","mixed",NA,"pancan_ped_mai_msk_2025_sequenced",0,55,0,0,0,0,0,0,FALSE,FALSE,"",0
+"hcc_jcopo_msk_2023","Hepatocellular Carcinoma (MSK, JCO Precis Oncol 2023)","hcc","37769223","hcc_jcopo_msk_2023_sequenced",0,51,0,0,0,0,0,0,FALSE,FALSE,"",0
+"breast_msk_cfdna_2026","Breast Cancer ctDNA (MSK, 2026)","breast",NA,"breast_msk_cfdna_2026_sequenced",0,50,0,0,0,0,0,0,FALSE,FALSE,"",0
+"sarcoma_dfci_genie_2026","Comparison of Cutaneous Sarcomas, CSCC and Deeper Sarcomas (DFCI, 2026)","mixed",NA,"sarcoma_dfci_genie_2026_sequenced",0,48,0,0,0,0,0,0,FALSE,FALSE,"",0
+"paac_msk_jco_2023","Pancreatic Acinar Cell Carcinoma (MSK, JCO 2023)","paac",NA,"paac_msk_jco_2023_sequenced",0,47,0,0,0,0,0,0,FALSE,FALSE,"",0
+"crc_dd_2022","Colorectal Cancer (MSK, JCO Precis Oncol 2022)","coadread","35235413","crc_dd_2022_sequenced",0,47,0,0,0,0,0,0,FALSE,FALSE,"",0
+"blca_pdx_msk_2025","Urothelial Cancer Patient Derived Organoids (MSK, 2025)","blca",NA,"blca_pdx_msk_2025_sequenced",0,45,0,0,0,0,0,0,TRUE,FALSE,"",0
+"hgsoc_msk_2021","High-Grade Serous Ovarian Cancer (MSK, NPJ Genome Med 2021)","hgsoc","34819508","hgsoc_msk_2021_sequenced",0,45,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ucec_ccr_cfdna_msk_2022","Endometrial Carcinoma cfDNA (MSK, Clin Cancer Res 2022)","ucec","36007103","ucec_ccr_cfdna_msk_2022_sequenced",0,44,0,0,0,0,0,0,FALSE,FALSE,"",0
+"glioma_msk_2018","Glioma (MSK, Nature 2019)","difg","30675060","glioma_msk_2018_sequenced",0,42,0,0,0,0,0,0,FALSE,FALSE,"",0
+"nsclc_unito_2016","Non-Small Cell Lung Cancer (University of Turin, Lung Cancer 2017)","nsclc","27346245","nsclc_unito_2016_sequenced",0,41,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lms_msk_2026","Sarcoma (MSK, 2026)","soft_tissue",NA,"lms_msk_2026_sequenced",0,41,0,0,0,0,0,0,FALSE,FALSE,"",0
+"lung_pdx_msk_2021","Thoracic Cancer (MSK, Nat Commun 2021)","lung","35440124","lung_pdx_msk_2021_sequenced",0,39,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ptad_msk_2026","Pituitary Adenoma (MSK, 2026)","ptad",NA,"ptad_msk_2026_sequenced",0,39,1,1,1,0,0,0,FALSE,FALSE,"",0
+"prad_msk_mdanderson_2023","Prostate Cancer MDA PCa PDX (MD Anderson, Clin Cancer Res 2024)","prostate","38488813","prad_msk_mdanderson_2023_sequenced",0,38,38,38,38,0,0,0,TRUE,FALSE,"",0
+"prad_organoids_msk_2022","Prostate Cancer (MSK, Science 2022)","prad","35617398","prad_organoids_msk_2022_sequenced",0,35,22,22,22,0,0,0,TRUE,FALSE,"",0
+"lymphoma_cellline_msk_2020","Lymphoma Cell Lines (MSK, Blood 2020)","lymph","33067607","lymphoma_cellline_msk_2020_sequenced",0,34,0,0,0,0,0,0,TRUE,FALSE,"",0
+"utuc_pdx_msk_2019","Upper Tract Urothelial Carcinoma PDX (MSK, Nat Commun 2020)","utuc","32332851","utuc_pdx_msk_2019_sequenced",0,34,0,0,0,0,0,0,TRUE,FALSE,"",0
+"ucec_msk_2024","Endometrial and Ovarian Cancer (MSK, Nature Medicine 2024)","mixed","38653864","ucec_msk_2024_sequenced",0,33,0,0,0,0,0,0,FALSE,FALSE,"",0
+"biliary_tract_adc_targets_msk_2026","Biliary Tract Tumors (MSK, 2026)","ihch",NA,"biliary_tract_adc_targets_msk_2026_sequenced",0,33,0,0,0,0,0,0,FALSE,FALSE,"",0
+"blca_plasmacytoid_mskcc_2016","Bladder Cancer (MSK, Nat Genet 2016)","blca","26901067","blca_plasmacytoid_mskcc_2016_sequenced",0,31,0,0,0,0,0,0,FALSE,FALSE,"",0
+"cscc_dfarber_2015","Cutaneous Squamous Cell Carcinoma (DFCI, Clin Cancer Res 2015)","cscc","25589618","cscc_dfarber_2015_sequenced",0,29,0,0,0,0,0,0,FALSE,FALSE,"",0
+"acyc_fmi_2014","Adenoid Cystic Carcinoma (FMI, Am J Surg Pathl. 2014)","acyc","24418857","acyc_fmi_2014_sequenced",0,28,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ovarian_msk_2025","Serous Ovarian Cancer (MSK, 2025)","ovary",NA,"ovarian_msk_2025_sequenced",0,27,0,0,0,0,0,0,FALSE,FALSE,"",0
+"crc_hta8_htan_2024","Colorectal Cancer (HTAN MSK, Nature 2025)","coadread","39478232","crc_hta8_htan_2024_sequenced",0,26,0,0,0,0,0,0,FALSE,FALSE,"",0
+"panet_msk_erc_2023","Pancreatic Neuroendocrine Tumors (MSK, 2023)","pancreas",NA,"panet_msk_erc_2023_sequenced",0,25,0,0,0,0,0,0,FALSE,FALSE,"",0
+"rms_msk_2023","Pediatric Rhabdomyosarcomas (MSK, JCO Precis Oncol 2023)","rms","37315267","rms_msk_2023_sequenced",0,24,0,0,0,0,0,0,FALSE,FALSE,"",0
+"ilc_msk_2023","Breast Invasive Lobular Carcinoma (MSK, NPJ Precis Oncol 2024)","breast","38347189","ilc_msk_2023_sequenced",0,24,0,0,0,0,0,0,FALSE,FALSE,"",0
+"biliary_tract_summit_2022","Metastatic Biliary Tract Cancers (SUMMIT - Neratinib Basket Trial, 2022)","biliary_tract",NA,"biliary_tract_summit_2022_sequenced",0,23,0,0,0,0,0,0,FALSE,FALSE,"",0
+"uec_msk_2024","Endometrial cancer HR-positive (MSK, 2024)","ucec",NA,"uec_msk_2024_sequenced",0,23,0,0,0,0,0,0,FALSE,FALSE,"",0
+"bladder_columbia_msk_2018","Bladder Cancer (Columbia University/MSK, Cell 2018)","bladder","29625057","bladder_columbia_msk_2018_sequenced",0,22,0,0,0,0,0,0,FALSE,FALSE,"",0
+"asclc_msk_2024","Atypical Small Cell Lung Cancer (MSK, Cancer Discov 2024)","lung","39185963","asclc_msk_2024_sequenced",0,20,0,0,0,0,0,0,FALSE,FALSE,"",0
+"soft_tissue_msk_2023","Rhabdomyosarcomas (MSK, NPJ Precis Oncol 2023)","rms","37730754","soft_tissue_msk_2023_sequenced",0,20,0,0,0,0,0,0,FALSE,FALSE,"",0
+"soft_tissue_myod1_msk_2025","MYOD1-mutant Spindle Cell Rhabdomyosarcoma (MSK, Sci Adv 2026)","rms","41758938","soft_tissue_myod1_msk_2025_sequenced",0,20,0,0,0,0,0,0,FALSE,FALSE,"",0
+"hcc_msk_venturaa_2018","Liver Hepatocellular Adenoma and Carcinomas (MSK, PLOS One 2018)","hcc","30052636","hcc_msk_venturaa_2018_sequenced",0,19,0,0,0,0,0,0,FALSE,FALSE,"",0
+"odg_msk_2017","Anaplastic Oligodendroglioma and Anaplastic Oligoastrocytoma (MSK, Neuro Oncol 2017)","difg","28472509","odg_msk_2017_sequenced",0,19,0,0,0,0,0,0,FALSE,FALSE,"",0
+"brca_bccrc_xenograft_2014","Breast Cancer Xenografts (British Columbia, Nature 2015)","brca","25470049","brca_bccrc_xenograft_2014_sequenced",0,15,15,15,15,0,0,0,TRUE,FALSE,"",0
+"mpnst_mskcc","Malignant Peripheral Nerve Sheath Tumor (MSK, Nat Genet 2014)","mpnst","25240281","mpnst_mskcc_sequenced",0,15,0,0,0,0,0,0,FALSE,FALSE,"",0
+"plmeso_msk_2024","Pleural Mesothelioma (MSK, Clin Cancer Res 2024)","plmeso","38630790","plmeso_msk_2024_sequenced",0,14,0,0,0,0,0,0,FALSE,FALSE,"",0
+"rbl_cfdna_msk_2020","Retinoblastoma cfDNA (MSK, Cancer Med 2020)","rbl","32633890","rbl_cfdna_msk_2020_sequenced",0,14,0,0,0,0,0,0,FALSE,FALSE,"",0
+"bladder_aubmc_2026","Bladder Cancer (AUBMC, 2026)","bladder",NA,"bladder_aubmc_2026_sequenced",0,13,0,0,0,0,0,0,FALSE,FALSE,"",0
+"scco_mskcc","Small Cell Carcinoma of the Ovary (MSK, Nat Genet 2014)","scco","24658004","scco_mskcc_sequenced",0,12,0,0,0,0,0,0,FALSE,FALSE,"",0
+"coadread_mskresistance_2022","Colorectal Cancer (MSK, Cancer Discovery 2022)","coadread","36355783","coadread_mskresistance_2022_sequenced",0,10,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_msk_2019","Prostate Cancer (MSK, Cell Metab 2020)","prostate","31564440","prad_msk_2019_sequenced",0,10,0,0,0,0,0,0,FALSE,FALSE,"",0
+"prad_mskcc_cheny1_organoids_2014","Prostate Adenocarcinoma Organoids (MSK, Cell 2014)","prad","25201530","prad_mskcc_cheny1_organoids_2014_sequenced",0,7,7,7,7,0,0,0,TRUE,FALSE,"",0
+"mfs_msk_2026","Myxofibrosarcoma/Undifferentiated Pleomorphic Sarcoma (MSK, 2026)","soft_tissue",NA,"mfs_msk_2026_sequenced",0,7,0,0,0,0,0,0,FALSE,FALSE,"",0
+"cllsll_msk_2026","Chronic Lymphocytic Leukemia (MSK, 2026)","cllsll",NA,"cllsll_msk_2026_sequenced",0,5,1,1,1,0,0,0,FALSE,FALSE,"",0
+"brca_jup_msk_2020","Juvenile Papillomatosis and Breast Cancer (MSK,J Pathol. 2015)","brca","33263939","brca_jup_msk_2020_sequenced",0,3,3,3,3,0,0,0,FALSE,FALSE,"",0
+"stmyec_wcm_2022","Myoepithelial Carcinomas of Soft Tissue (WCM, CSH Molecular Case Studies 2022)","stmyec","36577525","stmyec_wcm_2022_sequenced",0,2,2,2,2,0,0,0,FALSE,FALSE,"",0
+"astr_ut_2026","IDH-mutant Astrocytoma (ut, 2026)","astr",NA,"astr_ut_2026_sequenced",0,2,2,2,2,0,0,0,FALSE,FALSE,"",0
+"brca_hta9_htan_2022","Breast Cancer (HTAN, 2022)","brca","35243422","brca_hta9_htan_2022_sequenced",0,1,1,1,1,0,0,0,FALSE,FALSE,"",0
